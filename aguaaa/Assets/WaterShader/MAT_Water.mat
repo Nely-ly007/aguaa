@@ -38,22 +38,22 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _CausticsIntensity: 0.5
+    - _CausticsIntensity: 0.6
     - _CausticsScale: 8
     - _DistortionStrength: 0.02
-    - _FoamDistance: 0.3
-    - _FoamThreshold: 0.8
+    - _FoamDistance: 0.25
+    - _FoamThreshold: 0.7
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _Smoothness: 0.9
-    - _Transparency: 0.8
+    - _Smoothness: 0.75
+    - _Transparency: 0.85
     - _WaveFrequency: 2
-    - _WaveHeight: 0.15
+    - _WaveHeight: 0.2
     - _WaveSpeed: 1.5
     m_Colors:
-    - _DeepColor: {r: 0.02352941, g: 0.29411766, b: 0.5215686, a: 1}
+    - _DeepColor: {r: 0, g: 0.23137255, b: 0.5019608, a: 1}
     - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
-    - _WaterColor: {r: 0.08627448, g: 0.55294114, b: 0.7490196, a: 1}
+    - _WaterColor: {r: 0, g: 0.5568628, b: 0.73333335, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &1198175211738809852
